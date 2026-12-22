@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Chth0nic67/Chth0nic67/main/midnight.svg?v=2" width="100%" alt="Kurl Ernest Pomares" />
+<img src="https://raw.githubusercontent.com/Chth0nic67/Chth0nic67/005fc2d515503f772a56be15646f7b6e61cb8d09/midnight.svg" width="100%" alt="Kurl Ernest Pomares" />
 
 Hey, I’m **Kurl**. I studied Information Technology at Rizal Technological University. Here are a couple of web apps I worked on in college and what I’ve been up to since.
 
