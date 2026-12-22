@@ -1,8 +1,8 @@
-# Kurl Ernest Pomares
+<img src="https://raw.githubusercontent.com/Chth0nic67/Chth0nic67/main/midnight.svg" width="100%" alt="Kurl Ernest Pomares — Software Developer" />
 
-I'm an Information Technology graduate from Rizal Technological University. I build web applications that help teams track school partnerships and manage documents. I also develop a shop simulation game in Luau.
+I'm **Kurl**, an Information Technology graduate from Rizal Technological University. I build web applications that help teams track school partnerships and manage documents. I also develop a shop simulation game in Luau.
 
-## Selected projects
+## ✦ Selected projects
 
 ### [SDO Makati Partnership Monitoring System](https://github.com/Chth0nic67/sdo_monitoring)
 
@@ -12,7 +12,7 @@ As lead researcher and developer, I built a **Python and Django** application fo
 
 I co-developed a **React** application for managing nondisclosure agreements. My work included electronic signature capture, QR code processing and email notifications.
 
-## How I work with coding agents
+## ✦ How I work with coding agents
 
 I use **Claude Code** and **OpenAI Codex** to break down feature requests, investigate bugs and revise implementations after testing.
 
