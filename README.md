@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/Chth0nic67/Chth0nic67/005fc2d515503f772a56be15646f7b6e61cb8d09/midnight.svg" width="100%" alt="Kurl Ernest Pomares" />
 
-Hey, I’m **Kurl**. I studied Information Technology at Rizal Technological University. Lately, I’ve been building a little corner of Akihabara in Roblox.
+Hey, I’m **Kurl**. I studied Information Technology, with a running mind and building random passion projects here and there on the side.
 
 ## ✦ Selected projects
 
