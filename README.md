@@ -1,6 +1,6 @@
-<img src="https://raw.githubusercontent.com/Chth0nic67/Chth0nic67/main/midnight.svg" width="100%" alt="Kurl Ernest Pomares — Software Developer" />
+<img src="https://raw.githubusercontent.com/Chth0nic67/Chth0nic67/main/midnight.svg?v=2" width="100%" alt="Kurl Ernest Pomares" />
 
-I'm **Kurl**, an Information Technology graduate from Rizal Technological University. I build web applications that help teams track school partnerships and manage documents. I also develop a shop simulation game in Luau.
+Hey, I’m **Kurl**. I studied Information Technology at Rizal Technological University. Here are a couple of web apps I worked on in college and what I’ve been up to since.
 
 ## ✦ Selected projects
 
@@ -12,8 +12,10 @@ As lead researcher and developer, I built a **Python and Django** application fo
 
 I co-developed a **React** application for managing nondisclosure agreements. My work included electronic signature capture, QR code processing and email notifications.
 
-## ✦ How I work with coding agents
+## ✦ After hours
 
-I use **Claude Code** and **OpenAI Codex** to break down feature requests, investigate bugs and revise implementations after testing.
+I’m building **My Akiba Merch Shop**, a Roblox game where you run your own little anime store. You stock the shelves with figures and card packs, set prices, and try to keep up with the customers.
 
-In my shop simulator, I noticed customers slowing down and bumping into each other. I turned that observation into specific requirements for the agents. Customers should follow the sidewalk, enter on the right and exit on the left. During playtesting, I watch where they slow down or collide and use those examples to guide the next revision.
+Somehow, the part I keep coming back to is the front door.
+
+During playtesting, I noticed customers bumping into each other on their way in and out. My idea was to have them enter on the right and leave on the left. I’ve been tweaking their routes in Luau with Claude Code and Codex, then heading back into Studio to see who still gets stuck.
