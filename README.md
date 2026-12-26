@@ -2,7 +2,7 @@
 
 Hey, I’m **Kurl**. I studied Information Technology, and my mind tends to wander. Every now and then, it comes back with a side project.
 
-## ✦ Selected projects
+## ✦ Star Projects
 
 ### [SDO Makati Partnership Monitoring System](https://github.com/Chth0nic67/sdo_monitoring)
 
